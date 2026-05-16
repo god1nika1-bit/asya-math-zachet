@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шпаргалка — Математика 8 класс</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="cheatsheet">
+
+<nav class="nav">
+  <div class="nav-inner">
+    <span class="nav-title">Шпаргалка</span>
+    <a href="index.html">Главная</a>
+    <a href="geometry.html">Геометрия</a>
+    <a href="algebra.html">Алгебра</a>
+    <a href="cheatsheet.html" class="active">Шпаргалка</a>
+  </div>
+</nav>
+
+<main>
+
+<h1>Математика 8 класс — шпаргалка</h1>
+<p class="muted" style="font-size: 12px;">Распечатай Cmd+P → 2 страницы A4 landscape. Шапка-навигация при печати скрывается.</p>
+
+<!-- ============================================================ -->
+<!-- СТРАНИЦА 1 — ГЕОМЕТРИЯ                                        -->
+<!-- ============================================================ -->
+<h2 style="page-break-before: avoid;">Геометрия</h2>
+
+<div class="cheat-cols">
+
+  <div class="cheat-block">
+    <h3>Площади</h3>
+    <ul>
+      <li>Квадрат: <span data-tex="S = a^2"></span></li>
+      <li>Прямоугольник: <span data-tex="S = a b"></span></li>
+      <li>Параллелограмм: <span data-tex="S = a h"></span></li>
+      <li>Треугольник: <span data-tex="S = \tfrac{1}{2} a h"></span></li>
+      <li>Прямоуг. треуг.: <span data-tex="S = \tfrac{1}{2} a b"></span> (a, b — катеты)</li>
+      <li>Герон: <span data-tex="S = \sqrt{p(p-a)(p-b)(p-c)}"></span>, <span data-tex="p = \tfrac{a+b+c}{2}"></span></li>
+      <li>Трапеция: <span data-tex="S = \tfrac{1}{2}(a+b) h"></span></li>
+      <li>Ромб: <span data-tex="S = \tfrac{1}{2} d_1 d_2"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Теорема Пифагора</h3>
+    <ul>
+      <li><span data-tex="c^2 = a^2 + b^2"></span> (c — гипотенуза)</li>
+      <li>Обратная: если <span data-tex="c^2 = a^2 + b^2"></span> — треугольник прямоугольный</li>
+      <li>Тройки: (3,4,5), (5,12,13), (8,15,17), (7,24,25)</li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Тригонометрия (прямоуг. треуг.)</h3>
+    <ul>
+      <li><span data-tex="\sin\alpha = \frac{\text{против}}{\text{гипотенуза}}"></span></li>
+      <li><span data-tex="\cos\alpha = \frac{\text{прилеж}}{\text{гипотенуза}}"></span></li>
+      <li><span data-tex="\operatorname{tg}\alpha = \frac{\sin\alpha}{\cos\alpha}"></span></li>
+      <li><span data-tex="\sin^2\alpha + \cos^2\alpha = 1"></span></li>
+    </ul>
+    <table style="font-size: 12px; margin-top: 4px;">
+      <tr><th>α</th><th>30°</th><th>45°</th><th>60°</th></tr>
+      <tr><td>sin</td><td><span data-tex="\tfrac{1}{2}"></span></td><td><span data-tex="\tfrac{\sqrt{2}}{2}"></span></td><td><span data-tex="\tfrac{\sqrt{3}}{2}"></span></td></tr>
+      <tr><td>cos</td><td><span data-tex="\tfrac{\sqrt{3}}{2}"></span></td><td><span data-tex="\tfrac{\sqrt{2}}{2}"></span></td><td><span data-tex="\tfrac{1}{2}"></span></td></tr>
+      <tr><td>tg</td><td><span data-tex="\tfrac{1}{\sqrt{3}}"></span></td><td>1</td><td><span data-tex="\sqrt{3}"></span></td></tr>
+    </table>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Подобие</h3>
+    <ul>
+      <li>Коэффициент: <span data-tex="k = \frac{a_2}{a_1}"></span></li>
+      <li>Площади: <span data-tex="\frac{S_2}{S_1} = k^2"></span></li>
+      <li>Признаки: по 2 углам / по 2 сторонам и углу между ними / по 3 сторонам</li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Средняя линия</h3>
+    <ul>
+      <li>Треугольника: <span data-tex="m = \tfrac{1}{2} a"></span> (параллельна 3-й стороне)</li>
+      <li>Трапеции: <span data-tex="m = \tfrac{a + b}{2}"></span> (параллельна основаниям)</li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Медианы и биссектриса</h3>
+    <ul>
+      <li>Медиана делит треугольник на 2 равновеликих</li>
+      <li>3 медианы пересекаются в центроиде в отношении <strong>2:1</strong> от вершины</li>
+      <li>Биссектриса: <span data-tex="\frac{BD}{DC} = \frac{AB}{AC}"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Прямоугольный треуг. — пропорции</h3>
+    <p style="font-size: 11px; color: #555; margin: 2px 0;">h — высота на гипотенузу; <span data-tex="a_c, b_c"></span> — проекции катетов</p>
+    <ul>
+      <li><span data-tex="h^2 = a_c \cdot b_c"></span></li>
+      <li><span data-tex="a^2 = c \cdot a_c"></span></li>
+      <li><span data-tex="b^2 = c \cdot b_c"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Окружность</h3>
+    <ul>
+      <li>Касательная <span data-tex="\perp"></span> радиусу в точке касания</li>
+      <li>Из точки P две касательные: <strong>PA = PB</strong></li>
+      <li>Центральный угол = дуге</li>
+      <li>Вписанный угол = <strong>½ центрального</strong></li>
+      <li>Вписанный на полуокружности = <strong>90°</strong></li>
+      <li>Пересек. хорды: <span data-tex="AP \cdot PB = CP \cdot PD"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Вписанные / описанные</h3>
+    <ul>
+      <li>Вписанная окр.: центр в пересечении <strong>биссектрис</strong></li>
+      <li>Описанная окр.: центр в пересечении <strong>серединных перпендикуляров</strong></li>
+      <li>Около 4-угольника: <span data-tex="\angle A + \angle C = 180°"></span></li>
+      <li>В 4-угольник: <span data-tex="a + c = b + d"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Параллелограмм</h3>
+    <ul>
+      <li>Противоположные стороны и углы равны</li>
+      <li>Диагонали делятся пополам</li>
+      <li>Соседние углы: сумма = 180°</li>
+    </ul>
+    <h3 style="margin-top: 6px;">Прямоугольник</h3>
+    <ul><li>Параллелограмм + прямые углы → <strong>диагонали равны</strong></li></ul>
+    <h3 style="margin-top: 6px;">Ромб</h3>
+    <ul>
+      <li>Параллелограмм + равные стороны → <strong>диагонали ⊥ и биссектрисы углов</strong></li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- ============================================================ -->
+<!-- СТРАНИЦА 2 — АЛГЕБРА                                          -->
+<!-- ============================================================ -->
+<h2 style="page-break-before: always;">Алгебра</h2>
+
+<div class="cheat-cols">
+
+  <div class="cheat-block">
+    <h3>ФСУ — квадраты</h3>
+    <ul>
+      <li><span data-tex="(a+b)^2 = a^2 + 2ab + b^2"></span></li>
+      <li><span data-tex="(a-b)^2 = a^2 - 2ab + b^2"></span></li>
+      <li><span data-tex="a^2 - b^2 = (a-b)(a+b)"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>ФСУ — кубы</h3>
+    <ul>
+      <li><span data-tex="(a+b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3"></span></li>
+      <li><span data-tex="(a-b)^3 = a^3 - 3a^2 b + 3ab^2 - b^3"></span></li>
+      <li><span data-tex="a^3 + b^3 = (a+b)(a^2 - ab + b^2)"></span></li>
+      <li><span data-tex="a^3 - b^3 = (a-b)(a^2 + ab + b^2)"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Квадратное уравнение</h3>
+    <ul>
+      <li>Общий вид: <span data-tex="ax^2 + bx + c = 0"></span></li>
+      <li>Дискриминант: <span data-tex="D = b^2 - 4ac"></span></li>
+      <li>Корни: <span data-tex="x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}"></span></li>
+      <li>D &gt; 0 — 2 корня; D = 0 — 1; D &lt; 0 — нет</li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Теорема Виета</h3>
+    <p style="font-size: 11px; color: #555; margin: 2px 0;">для приведённого <span data-tex="x^2 + px + q = 0"></span></p>
+    <ul>
+      <li><span data-tex="x_1 + x_2 = -p"></span></li>
+      <li><span data-tex="x_1 \cdot x_2 = q"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Неполные квадратные</h3>
+    <ul>
+      <li><span data-tex="ax^2 = 0"></span> → x = 0</li>
+      <li><span data-tex="ax^2 + c = 0"></span> → <span data-tex="x = \pm\sqrt{-c/a}"></span></li>
+      <li><span data-tex="ax^2 + bx = 0"></span> → x(ax+b) = 0 → x = 0 или x = −b/a</li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Квадратный корень</h3>
+    <ul>
+      <li><span data-tex="\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}"></span></li>
+      <li><span data-tex="\sqrt{a/b} = \sqrt{a}/\sqrt{b}"></span></li>
+      <li><span data-tex="(\sqrt{a})^2 = a"></span> (a ≥ 0)</li>
+      <li><span data-tex="\sqrt{a^2} = |a|"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Освобождение от иррациональности</h3>
+    <ul>
+      <li><span data-tex="\frac{1}{\sqrt{a}} = \frac{\sqrt{a}}{a}"></span></li>
+      <li><span data-tex="\frac{1}{\sqrt{a} + b}"></span>: умножить на сопряжённое <span data-tex="(\sqrt{a} - b)"></span></li>
+      <li><span data-tex="(\sqrt{a} + b)(\sqrt{a} - b) = a - b^2"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Модуль</h3>
+    <ul>
+      <li><span data-tex="|x| = x"></span> при x ≥ 0; <span data-tex="|x| = -x"></span> при x &lt; 0</li>
+      <li><span data-tex="|x| = a \Leftrightarrow x = \pm a"></span> (a ≥ 0)</li>
+      <li><span data-tex="|x| < a \Leftrightarrow -a < x < a"></span></li>
+      <li><span data-tex="|x| > a \Leftrightarrow x < -a"></span> или <span data-tex="x > a"></span></li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Неравенства</h3>
+    <ul>
+      <li>Слагаемые переносим — меняем знак</li>
+      <li>Делим/множим на &gt;0 — знак сохраняется</li>
+      <li>Делим/множим на &lt;0 — знак <strong>меняется</strong></li>
+      <li>Система: пересечение решений</li>
+    </ul>
+  </div>
+
+  <div class="cheat-block">
+    <h3>Алгебраическая дробь</h3>
+    <ul>
+      <li>ОДЗ: знаменатель ≠ 0</li>
+      <li>Сокращать: раскладывать на множители</li>
+      <li>Сложение: к общему знаменателю</li>
+      <li>Деление = умножение на «перевёрнутую»</li>
+    </ul>
+  </div>
+
+</div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="assets/widgets.js"></script>
+</body>
+</html>

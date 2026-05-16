@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зачёт по математике, 8 класс — Асюта, 17 мая</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <span class="nav-title">Зачёт 17 мая</span>
+    <a href="index.html" class="active">Главная</a>
+    <a href="geometry.html">Геометрия</a>
+    <a href="algebra.html">Алгебра</a>
+    <a href="cheatsheet.html">Шпаргалка</a>
+  </div>
+  <div class="progress-bar"><div class="progress-bar-fill"></div></div>
+</nav>
+
+<main class="page">
+
+  <h1>Математика, 8 класс — устный зачёт</h1>
+  <p class="lead">29 тем по геометрии и алгебре. Определения, интуиция, интерактивные демо, боссфайты с разбором.</p>
+
+  <div class="signature">
+    <p><strong>Собрано для Аси.</strong> Верю, что за ночь ты пройдёшь всё и завтра ответишь спокойно и уверенно.</p>
+    <p>А если что-то не успеешь — открой этот файл прямо в школе и предложи скинуть его как вклад в развитие математики в школе. В крайнем случае можно объяснить, что у тебя появился хороший репетитор и всё лето ты посвятишь математике.</p>
+  </div>
+
+  <h3>Как пользоваться</h3>
+  <p>Внизу — список всех 29 тем. Прочитай каждую: определение (его надо знать наизусть), интуицию (чтобы понять <em>почему</em> так), посмотри демо (там фигуры можно тащить мышкой — поиграй, увидишь как меняются формулы), реши боссфайт (одна короткая задача в конце каждой темы — кликни на «Боссфайт» и попробуй решить, потом откроешь разбор).</p>
+  <p>Когда тема понятна — поставь галочку. Прогресс сохраняется в браузере, перезагрузка не сбросит.</p>
+  <p>Перед зачётом — <a href="cheatsheet.html">распечатай шпаргалку</a> (Cmd+P в Chrome → 2 листа A4).</p>
+
+  <div class="section-header">
+    <h2>Геометрия</h2>
+    <span class="progress-stat" data-progress-stat></span>
+  </div>
+
+  <ul class="topics-grid">
+    <li><input type="checkbox" data-topic="geo-01"><a href="geometry.html#geo-01">1. Многоугольник</a></li>
+    <li><input type="checkbox" data-topic="geo-02"><a href="geometry.html#geo-02">2. Параллелограмм</a></li>
+    <li><input type="checkbox" data-topic="geo-03"><a href="geometry.html#geo-03">3. Трапеция</a></li>
+    <li><input type="checkbox" data-topic="geo-04"><a href="geometry.html#geo-04">4. Прямоугольник</a></li>
+    <li><input type="checkbox" data-topic="geo-05"><a href="geometry.html#geo-05">5. Ромб</a></li>
+    <li><input type="checkbox" data-topic="geo-06"><a href="geometry.html#geo-06">6. Квадрат</a></li>
+    <li><input type="checkbox" data-topic="geo-07"><a href="geometry.html#geo-07">7. Площади фигур (полный список формул)</a></li>
+    <li><input type="checkbox" data-topic="geo-08"><a href="geometry.html#geo-08">8. Отношение площадей треугольников с равными высотами</a></li>
+    <li><input type="checkbox" data-topic="geo-09"><a href="geometry.html#geo-09">9. Пропорциональные отрезки в прямоугольном треугольнике</a></li>
+    <li><input type="checkbox" data-topic="geo-10"><a href="geometry.html#geo-10">10. Биссектриса и медиана треугольника</a></li>
+    <li><input type="checkbox" data-topic="geo-11"><a href="geometry.html#geo-11">11. Теорема Пифагора</a></li>
+    <li><input type="checkbox" data-topic="geo-12"><a href="geometry.html#geo-12">12. Подобные треугольники</a></li>
+    <li><input type="checkbox" data-topic="geo-13"><a href="geometry.html#geo-13">13. Признаки подобия треугольников</a></li>
+    <li><input type="checkbox" data-topic="geo-14"><a href="geometry.html#geo-14">14. Средняя линия треугольника и трапеции</a></li>
+    <li><input type="checkbox" data-topic="geo-15"><a href="geometry.html#geo-15">15. Медианы и центроид</a></li>
+    <li><input type="checkbox" data-topic="geo-16"><a href="geometry.html#geo-16">16. Тригонометрия в прямоугольном треугольнике</a></li>
+    <li><input type="checkbox" data-topic="geo-17"><a href="geometry.html#geo-17">17. Окружность: секущая и касательная</a></li>
+    <li><input type="checkbox" data-topic="geo-18"><a href="geometry.html#geo-18">18. Центральный и вписанный углы</a></li>
+    <li><input type="checkbox" data-topic="geo-19"><a href="geometry.html#geo-19">19. Хорды и углы между ними</a></li>
+    <li><input type="checkbox" data-topic="geo-20"><a href="geometry.html#geo-20">20. Вписанные и описанные окружности</a></li>
+  </ul>
+
+  <div class="section-header">
+    <h2>Алгебра</h2>
+  </div>
+
+  <ul class="topics-grid">
+    <li><input type="checkbox" data-topic="alg-01"><a href="algebra.html#alg-01">1. ФСУ — формулы сокращённого умножения</a></li>
+    <li><input type="checkbox" data-topic="alg-02"><a href="algebra.html#alg-02">2. Модуль</a></li>
+    <li><input type="checkbox" data-topic="alg-03"><a href="algebra.html#alg-03">3. Неравенства и системы</a></li>
+    <li><input type="checkbox" data-topic="alg-04"><a href="algebra.html#alg-04">4. Арифметический квадратный корень</a></li>
+    <li><input type="checkbox" data-topic="alg-05"><a href="algebra.html#alg-05">5. Освобождение от иррациональности</a></li>
+    <li><input type="checkbox" data-topic="alg-06"><a href="algebra.html#alg-06">6. Неполные квадратные уравнения</a></li>
+    <li><input type="checkbox" data-topic="alg-07"><a href="algebra.html#alg-07">7. Приведённое квадратное и теорема Виета</a></li>
+    <li><input type="checkbox" data-topic="alg-08"><a href="algebra.html#alg-08">8. Алгебраическая дробь и ОДЗ</a></li>
+    <li><input type="checkbox" data-topic="alg-09"><a href="algebra.html#alg-09">9. Квадратное уравнение и дискриминант</a></li>
+  </ul>
+
+  <h3 style="margin-top: 60px;">Тактика на устный зачёт</h3>
+  <p>Когда вызовут к доске — не паникуй. Алгоритм ответа всегда один и тот же: <strong>определение → свойство → пример</strong>. Сначала точно проговариваешь, что это такое (определение), потом перечисляешь его свойства/признаки, потом рисуешь маленький пример. Если попался вопрос «когда применяем X», добавляешь «X применяется когда то-то и то-то, например...».</p>
+  <p>Главная ошибка — попытаться сказать «всё, что знаю» одной кучей. Преподаватель ждёт <em>структуру</em>, а не объём.</p>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="assets/widgets.js"></script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алгебра 8 класс — Асюта</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <span class="nav-title">Алгебра</span>
+    <a href="index.html">Главная</a>
+    <a href="geometry.html">Геометрия</a>
+    <a href="algebra.html" class="active">Алгебра</a>
+    <a href="cheatsheet.html">Шпаргалка</a>
+  </div>
+</nav>
+
+<main class="page">
+
+<h1>Алгебра — 8 класс</h1>
+<p class="lead">9 тем устного зачёта. Формулы, свойства, типичные приёмы — с разборами.</p>
+
+<!-- ============================================================ -->
+<!-- 1. ФСУ                                                         -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-01">
+  <div class="topic-num">Тема 1</div>
+  <h2>Формулы сокращённого умножения (ФСУ)</h2>
+
+  <div class="intuition">
+    <span class="label">Интуиция:</span> ФСУ — это <em>заготовки</em>. Любую из них можно вывести «в лоб» через раскрытие скобок, но это долго. Если выучить наизусть — экономишь время на каждой задаче.
+  </div>
+
+  <h4>Квадрат суммы и разности</h4>
+  <div class="formula-block">
+    <span data-tex="(a + b)^2 = a^2 + 2ab + b^2" data-display="true"></span>
+    <span data-tex="(a - b)^2 = a^2 - 2ab + b^2" data-display="true"></span>
+  </div>
+  <p>Главное — <strong>не забыть удвоенное произведение</strong> в середине. Самая частая ошибка.</p>
+
+  <h4>Разность квадратов</h4>
+  <div class="formula-block">
+    <span data-tex="a^2 - b^2 = (a - b)(a + b)" data-display="true"></span>
+  </div>
+  <p>Знак минус превращается в <em>разложение на множители</em> — это очень полезный приём. Запомни: <strong>«разность квадратов = произведение разности на сумму»</strong>.</p>
+
+  <h4>Куб суммы и разности</h4>
+  <div class="formula-block">
+    <span data-tex="(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3" data-display="true"></span>
+    <span data-tex="(a - b)^3 = a^3 - 3a^2 b + 3ab^2 - b^3" data-display="true"></span>
+  </div>
+
+  <div class="widget" data-widget="fsu-square-sum">
+    <div class="widget-title">Квадрат суммы (a+b)² — геометрическое доказательство</div>
+    <div class="widget-hint">Большой квадрат со стороной (a+b) разрезается на 4 части: квадрат a×a, квадрат b×b и два прямоугольника a×b. Сумма их площадей и есть (a+b)².</div>
+    <svg></svg>
+    <label>a: <input type="range" data-slider="a" min="1" max="7" value="4" step="1"></label>
+    <label>b: <input type="range" data-slider="b" min="1" max="7" value="3" step="1"></label>
+    <div class="widget-readout">
+      <span data-r="a2"></span>
+      <span data-r="ab"></span>
+      <span data-r="b2"></span>
+      <span data-r="sum"></span>
+    </div>
+    <div class="widget-note">Формула <em>(a+b)² = a² + 2ab + b²</em> — это просто «склейка» площадей четырёх кусков. Куб суммы <em>(a+b)³</em> работает по той же логике, только в 3D — формулу выучи в виде <em>(a+b)³ = a³ + 3a²b + 3ab² + b³</em>.</div>
+  </div>
+
+  <h4>Сумма и разность кубов</h4>
+  <div class="formula-block">
+    <span data-tex="a^3 + b^3 = (a + b)(a^2 - ab + b^2)" data-display="true"></span>
+    <span data-tex="a^3 - b^3 = (a - b)(a^2 + ab + b^2)" data-display="true"></span>
+  </div>
+  <p><strong>Запомни знаки:</strong> в скобках с одним членом — «как в формуле» (a+b или a−b). В скобке с тремя членами — <em>средний знак</em> противоположен. И квадрат, и одиночное произведение, и квадрат.</p>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Разложи на множители: <span data-tex="x^2 - 9">x² − 9</span> и <span data-tex="a^3 + 27">a³ + 27</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p><span data-tex="x^2 - 9 = x^2 - 3^2 = (x - 3)(x + 3)">x² − 9 = (x − 3)(x + 3)</span> — разность квадратов.</p>
+      <p><span data-tex="a^3 + 27 = a^3 + 3^3 = (a + 3)(a^2 - 3a + 9)">a³ + 27 = (a + 3)(a² − 3a + 9)</span> — сумма кубов.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 2. Модуль                                                      -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-02">
+  <div class="topic-num">Тема 2</div>
+  <h2>Модуль</h2>
+
+  <div class="definition">
+    <div class="label">Определение</div>
+    <p><strong>Модуль</strong> числа (или абсолютная величина) — это его расстояние до нуля на числовой прямой. По определению:</p>
+  </div>
+
+  <div class="formula-block">
+    <span data-tex="|x| = \begin{cases} x, &\text{если } x \geq 0 \\ -x, &\text{если } x < 0 \end{cases}" data-display="true"></span>
+  </div>
+
+  <div class="intuition">
+    <span class="label">Интуиция:</span> модуль <em>«стирает» знак</em>. |5| = 5, |−5| = 5. Внутри модуля число может быть любым — на выходе всегда неотрицательное.
+  </div>
+
+  <h4>Свойства</h4>
+  <ul>
+    <li><span data-tex="|x| \geq 0">|x| ≥ 0</span> всегда.</li>
+    <li><span data-tex="|x| = |{-x}|">|x| = |−x|</span>.</li>
+    <li><span data-tex="|x \cdot y| = |x| \cdot |y|">|xy| = |x|·|y|</span>.</li>
+    <li><span data-tex="\left|\frac{x}{y}\right| = \frac{|x|}{|y|}">|x/y| = |x|/|y|</span> (при y ≠ 0).</li>
+    <li><span data-tex="\sqrt{x^2} = |x|">√(x²) = |x|</span> — это важно! Не «равно x», а равно <em>модулю</em>.</li>
+  </ul>
+
+  <h4>Уравнения и неравенства с модулем</h4>
+  <ul>
+    <li><span data-tex="|x| = a">|x| = a</span> (a ≥ 0) ⇔ <span data-tex="x = a">x = a</span> или <span data-tex="x = -a">x = −a</span>.</li>
+    <li><span data-tex="|x| < a">|x| &lt; a</span> ⇔ <span data-tex="-a < x < a">−a &lt; x &lt; a</span>.</li>
+    <li><span data-tex="|x| > a">|x| &gt; a</span> ⇔ <span data-tex="x < -a">x &lt; −a</span> или <span data-tex="x > a">x &gt; a</span>.</li>
+  </ul>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Реши уравнение <span data-tex="|x - 3| = 5">|x − 3| = 5</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>Выражение в модуле равно либо 5, либо −5: <span data-tex="x - 3 = 5">x − 3 = 5</span> ⇒ x = 8; или <span data-tex="x - 3 = -5">x − 3 = −5</span> ⇒ x = −2. Ответ: <strong>x = 8 или x = −2</strong>.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 3. Неравенства и системы                                       -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-03">
+  <div class="topic-num">Тема 3</div>
+  <h2>Неравенства и их системы</h2>
+
+  <h4>Основные правила</h4>
+  <ol>
+    <li>Слагаемые можно <em>переносить</em> из одной части в другую с противоположным знаком.</li>
+    <li>Обе части можно умножать или делить на одно и то же <em>положительное</em> число — знак неравенства <strong>сохраняется</strong>.</li>
+    <li>При умножении/делении на <em>отрицательное</em> число знак неравенства <strong>меняется на противоположный</strong>.</li>
+  </ol>
+
+  <div class="intuition">
+    <span class="label">Интуиция:</span> неравенство — это сравнение. Если умножаешь обе стороны на −1, ты «переворачиваешь» числовую прямую (5 становится −5, 3 становится −3). То, что было «больше», теперь «меньше». Знак переворачивается.
+  </div>
+
+  <h4>Системы неравенств</h4>
+  <p>Решить <strong>систему</strong> неравенств — значит найти числа, удовлетворяющие <em>всем</em> неравенствам одновременно. Решение системы — это <em>пересечение</em> решений каждого неравенства.</p>
+
+  <p>Удобно рисовать на числовой прямой: каждое неравенство даёт штриховку, пересечение штриховок — ответ.</p>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Реши неравенство <span data-tex="-3x + 7 \leq 1">−3x + 7 ≤ 1</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>Переносим 7: <span data-tex="-3x \leq -6">−3x ≤ −6</span>. Делим на −3 — <em>знак меняется</em>: <span data-tex="x \geq 2">x ≥ 2</span>. Ответ: <strong>[2; +∞)</strong>.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 4. Квадратный корень                                          -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-04">
+  <div class="topic-num">Тема 4</div>
+  <h2>Арифметический квадратный корень</h2>
+
+  <div class="definition">
+    <div class="label">Определение</div>
+    <p><strong>Арифметический квадратный корень</strong> из числа a (где a ≥ 0) — это такое <em>неотрицательное</em> число, квадрат которого равен a:</p>
+  </div>
+
+  <div class="formula-block">
+    <span data-tex="\sqrt{a} = b\ \Leftrightarrow\ b^2 = a\ \text{и}\ b \geq 0" data-display="true"></span>
+  </div>
+
+  <div class="intuition">
+    <span class="label">Интуиция:</span> «корень» — это <em>обратная операция</em> к возведению в квадрат. <span data-tex="\sqrt{25} = 5">√25 = 5</span>, потому что 5² = 25. Заметь: не «±5», а именно 5 — арифметический корень всегда положительный (или ноль).
+  </div>
+
+  <h4>Свойства</h4>
+  <div class="formula-block">
+    <span data-tex="\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}" data-display="true"></span>
+    <span data-tex="\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}\ \ (b \neq 0)" data-display="true"></span>
+    <span data-tex="(\sqrt{a})^2 = a\ \ (a \geq 0)" data-display="true"></span>
+    <span data-tex="\sqrt{a^2} = |a|" data-display="true"></span>
+  </div>
+
+  <h4>Типичные приёмы</h4>
+  <ul>
+    <li><strong>Вынесение из-под корня:</strong> <span data-tex="\sqrt{72} = \sqrt{36 \cdot 2} = 6\sqrt{2}">√72 = √(36·2) = 6√2</span>. Ищи в подкоренном выражении полные квадраты.</li>
+    <li><strong>Внесение под корень:</strong> <span data-tex="3\sqrt{2} = \sqrt{9 \cdot 2} = \sqrt{18}">3√2 = √(9·2) = √18</span>.</li>
+    <li><strong>Сравнение:</strong> чтобы сравнить <span data-tex="3\sqrt{2}">3√2</span> и <span data-tex="2\sqrt{3}">2√3</span>, занеси под корень: <span data-tex="\sqrt{18}">√18</span> vs <span data-tex="\sqrt{12}">√12</span>. Очевидно, <span data-tex="3\sqrt{2} > 2\sqrt{3}">3√2 &gt; 2√3</span>.</li>
+  </ul>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Вычисли: <span data-tex="\sqrt{200} - \sqrt{50}">√200 − √50</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>Вынесем полные квадраты: <span data-tex="\sqrt{200} = \sqrt{100 \cdot 2} = 10\sqrt{2}">√200 = 10√2</span>, <span data-tex="\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt{2}">√50 = 5√2</span>. Тогда <span data-tex="10\sqrt{2} - 5\sqrt{2} = 5\sqrt{2}">10√2 − 5√2 = 5√2</span>. Ответ: <strong>5√2</strong>.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 5. Освобождение от иррациональности                           -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-05">
+  <div class="topic-num">Тема 5</div>
+  <h2>Освобождение от иррациональности в знаменателе</h2>
+
+  <div class="intuition">
+    <span class="label">Зачем:</span> традиционно в ответах не оставляют корней в <em>знаменателе</em> — это считается «неоконченной» формой. Корень в числителе — нормально, в знаменателе — нужно убрать.
+  </div>
+
+  <h4>Случай 1: один корень в знаменателе</h4>
+  <p>Умножаем числитель и знаменатель на тот же корень.</p>
+  <div class="formula-block">
+    <span data-tex="\frac{1}{\sqrt{a}} = \frac{1 \cdot \sqrt{a}}{\sqrt{a} \cdot \sqrt{a}} = \frac{\sqrt{a}}{a}" data-display="true"></span>
+  </div>
+
+  <p>Пример: <span data-tex="\frac{6}{\sqrt{3}} = \frac{6\sqrt{3}}{3} = 2\sqrt{3}">6/√3 = 6√3/3 = 2√3</span>.</p>
+
+  <h4>Случай 2: сумма или разность с корнем</h4>
+  <p>Умножаем на <strong>сопряжённое выражение</strong> — то же выражение с противоположным знаком. Это даёт разность квадратов и снимает корень.</p>
+
+  <div class="formula-block">
+    <span data-tex="\frac{1}{\sqrt{a} + b} = \frac{\sqrt{a} - b}{(\sqrt{a} + b)(\sqrt{a} - b)} = \frac{\sqrt{a} - b}{a - b^2}" data-display="true"></span>
+  </div>
+
+  <p>Пример: <span data-tex="\frac{2}{\sqrt{5} + 1} = \frac{2(\sqrt{5} - 1)}{5 - 1} = \frac{2(\sqrt{5} - 1)}{4} = \frac{\sqrt{5} - 1}{2}">2/(√5 + 1) = 2(√5 − 1)/(5 − 1) = (√5 − 1)/2</span>.</p>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Освободи от иррациональности: <span data-tex="\frac{3}{\sqrt{7} - 2}">3/(√7 − 2)</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>Сопряжённое — <span data-tex="\sqrt{7} + 2">√7 + 2</span>. Умножим: <span data-tex="\frac{3(\sqrt{7} + 2)}{(\sqrt{7})^2 - 2^2} = \frac{3(\sqrt{7} + 2)}{7 - 4} = \frac{3(\sqrt{7} + 2)}{3} = \sqrt{7} + 2">3(√7+2)/(7−4) = 3(√7+2)/3 = √7 + 2</span>. Ответ: <strong>√7 + 2</strong>.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 6. Неполные квадратные                                         -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-06">
+  <div class="topic-num">Тема 6</div>
+  <h2>Неполные квадратные уравнения</h2>
+
+  <p>Полное квадратное: <span data-tex="ax^2 + bx + c = 0">ax² + bx + c = 0</span> (все три коэффициента ненулевые). Если хотя бы один из b или c равен нулю — уравнение <strong>неполное</strong>. Три случая.</p>
+
+  <h4>Случай 1: <span data-tex="ax^2 = 0">ax² = 0</span> (b = 0, c = 0)</h4>
+  <p>Решение: <span data-tex="x = 0">x = 0</span> (единственный корень).</p>
+
+  <h4>Случай 2: <span data-tex="ax^2 + c = 0">ax² + c = 0</span> (b = 0)</h4>
+  <div class="formula-block">
+    <span data-tex="x^2 = -\frac{c}{a}\ \Rightarrow\ x = \pm\sqrt{-\frac{c}{a}}" data-display="true"></span>
+  </div>
+  <p>Если <span data-tex="-c/a > 0">−c/a &gt; 0</span> — два корня; если <span data-tex="-c/a < 0">−c/a &lt; 0</span> — корней нет (под корнем не может быть отрицательное число).</p>
+
+  <p>Пример: <span data-tex="2x^2 - 18 = 0 \Rightarrow x^2 = 9 \Rightarrow x = \pm 3">2x² − 18 = 0 ⇒ x² = 9 ⇒ x = ±3</span>.</p>
+
+  <h4>Случай 3: <span data-tex="ax^2 + bx = 0">ax² + bx = 0</span> (c = 0)</h4>
+  <p>Выносим x за скобку:</p>
+  <div class="formula-block">
+    <span data-tex="x(ax + b) = 0" data-display="true"></span>
+  </div>
+  <p>Произведение равно нулю, когда хотя бы один множитель равен нулю: <span data-tex="x = 0">x = 0</span> или <span data-tex="x = -b/a">x = −b/a</span>.</p>
+
+  <p>Пример: <span data-tex="3x^2 - 12x = 0 \Rightarrow 3x(x - 4) = 0 \Rightarrow x = 0\ \text{или}\ x = 4">3x² − 12x = 0 ⇒ 3x(x − 4) = 0 ⇒ x = 0 или x = 4</span>.</p>
+
+  <p><strong>Важно:</strong> при выносе x ни в коем случае не «сокращай» на x — потеряешь корень x = 0.</p>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Реши: <span data-tex="5x^2 + 10x = 0">5x² + 10x = 0</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p><span data-tex="5x(x + 2) = 0 \Rightarrow x = 0\ \text{или}\ x = -2">5x(x + 2) = 0 ⇒ x = 0 или x = −2</span>. Ответ: <strong>x = 0 или x = −2</strong>.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 7. Виета                                                       -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-07">
+  <div class="topic-num">Тема 7</div>
+  <h2>Приведённое квадратное уравнение и теорема Виета</h2>
+
+  <div class="definition">
+    <div class="label">Определение</div>
+    <p><strong>Приведённое</strong> квадратное уравнение — это уравнение вида <span data-tex="x^2 + px + q = 0">x² + px + q = 0</span>, то есть коэффициент при <span data-tex="x^2">x²</span> равен 1.</p>
+  </div>
+
+  <p>Любое квадратное уравнение можно сделать приведённым, разделив обе части на a.</p>
+
+  <h4>Теорема Виета</h4>
+  <p>Если <span data-tex="x_1, x_2">x₁, x₂</span> — корни приведённого уравнения <span data-tex="x^2 + px + q = 0">x² + px + q = 0</span>, то:</p>
+
+  <div class="formula-block">
+    <span data-tex="x_1 + x_2 = -p" data-display="true"></span>
+    <span data-tex="x_1 \cdot x_2 = q" data-display="true"></span>
+  </div>
+
+  <div class="intuition">
+    <span class="label">Интуиция:</span> если умножить <span data-tex="(x - x_1)(x - x_2)">(x − x₁)(x − x₂)</span> и раскрыть скобки, получится <span data-tex="x^2 - (x_1 + x_2) x + x_1 x_2">x² − (x₁ + x₂)x + x₁x₂</span>. Сравнив с <span data-tex="x^2 + px + q">x² + px + q</span>, видим: −(x₁ + x₂) = p (значит сумма = −p), а x₁·x₂ = q. Никакой магии.
+  </div>
+
+  <h4>Когда полезно</h4>
+  <p>Если коэффициенты простые, можно <em>подобрать корни в уме</em>. Например, <span data-tex="x^2 - 7x + 12 = 0">x² − 7x + 12 = 0</span>: ищем два числа, сумма которых 7, а произведение 12. Это <strong>3 и 4</strong>. Корни x = 3 и x = 4.</p>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Не решая уравнения, найди сумму и произведение корней: <span data-tex="x^2 - 5x - 14 = 0">x² − 5x − 14 = 0</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>По Виету: сумма = −p = −(−5) = <strong>5</strong>, произведение = q = <strong>−14</strong>.</p>
+      <p>(Бонус: ищем два числа с суммой 5 и произведением −14 → это 7 и −2. Корни: x₁ = 7, x₂ = −2.)</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 8. Алгебраическая дробь                                       -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-08">
+  <div class="topic-num">Тема 8</div>
+  <h2>Алгебраическая дробь и её ОДЗ</h2>
+
+  <div class="definition">
+    <div class="label">Определение</div>
+    <p><strong>Алгебраическая дробь</strong> — это выражение вида <span data-tex="\frac{P(x)}{Q(x)}">P(x)/Q(x)</span>, где P и Q — многочлены, причём Q ≠ 0.</p>
+  </div>
+
+  <h4>Область определения (ОДЗ)</h4>
+  <p>ОДЗ — это все значения x, при которых дробь <em>имеет смысл</em>. Главное условие: <strong>знаменатель не равен нулю</strong>. Чтобы найти ОДЗ:</p>
+  <ol>
+    <li>Приравниваем знаменатель к нулю: <span data-tex="Q(x) = 0">Q(x) = 0</span>.</li>
+    <li>Находим все корни.</li>
+    <li>ОДЗ — это все x, <em>кроме</em> найденных корней.</li>
+  </ol>
+
+  <p>Пример: для дроби <span data-tex="\frac{x + 3}{x^2 - 4}">(x+3)/(x²−4)</span> знаменатель = 0 при x² = 4, то есть x = 2 или x = −2. ОДЗ: <span data-tex="x \neq 2,\ x \neq -2">x ≠ 2, x ≠ −2</span>.</p>
+
+  <h4>Сокращение дробей</h4>
+  <p>Чтобы сократить алгебраическую дробь, надо <em>разложить числитель и знаменатель на множители</em> и сократить общий множитель.</p>
+
+  <p>Пример: <span data-tex="\frac{x^2 - 4}{x + 2} = \frac{(x - 2)(x + 2)}{x + 2} = x - 2">(x²−4)/(x+2) = (x−2)(x+2)/(x+2) = x − 2</span> (при x ≠ −2 — это часть ОДЗ).</p>
+
+  <h4>Действия с дробями</h4>
+  <ul>
+    <li><strong>Сложение/вычитание:</strong> приводим к общему знаменателю.</li>
+    <li><strong>Умножение:</strong> числитель на числитель, знаменатель на знаменатель.</li>
+    <li><strong>Деление:</strong> заменяем на умножение на «перевёрнутую» дробь.</li>
+  </ul>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Найди ОДЗ и упрости: <span data-tex="\frac{x^2 - 9}{x^2 - 6x + 9}">(x²−9)/(x²−6x+9)</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>Знаменатель <span data-tex="x^2 - 6x + 9 = (x - 3)^2">x² − 6x + 9 = (x−3)²</span>. Корень: x = 3. <strong>ОДЗ: x ≠ 3</strong>.</p>
+      <p>Числитель: <span data-tex="x^2 - 9 = (x - 3)(x + 3)">(x−3)(x+3)</span>. Сокращаем: <span data-tex="\frac{(x-3)(x+3)}{(x-3)^2} = \frac{x+3}{x-3}">(x+3)/(x−3)</span>. Ответ: <strong>(x+3)/(x−3) при x ≠ 3</strong>.</p>
+    </details>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 9. Квадратное уравнение и дискриминант                        -->
+<!-- ============================================================ -->
+<section class="topic" id="alg-09">
+  <div class="topic-num">Тема 9</div>
+  <h2>Квадратное уравнение и дискриминант</h2>
+
+  <div class="definition">
+    <div class="label">Общий вид</div>
+    <p><span data-tex="ax^2 + bx + c = 0">ax² + bx + c = 0</span>, где <span data-tex="a \neq 0">a ≠ 0</span>.</p>
+  </div>
+
+  <h4>Дискриминант</h4>
+  <div class="formula-block">
+    <span data-tex="D = b^2 - 4ac" data-display="true"></span>
+  </div>
+
+  <p>Дискриминант определяет, сколько корней:</p>
+  <ul>
+    <li><span data-tex="D > 0">D &gt; 0</span> — <strong>два различных корня</strong>.</li>
+    <li><span data-tex="D = 0">D = 0</span> — <strong>один корень (двойной)</strong>.</li>
+    <li><span data-tex="D < 0">D &lt; 0</span> — <strong>корней нет</strong> (в действительных числах).</li>
+  </ul>
+
+  <h4>Формула корней</h4>
+  <div class="formula-block">
+    <span data-tex="x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}" data-display="true"></span>
+  </div>
+
+  <p>Если D = 0, то корень один: <span data-tex="x = -\frac{b}{2a}">x = −b/(2a)</span>.</p>
+
+  <div class="widget" data-widget="discriminant-parabola">
+    <div class="widget-title">Дискриминант и парабола</div>
+    <div class="widget-hint">Меняй a, b, c. Парабола <span data-tex="y = ax^2 + bx + c">y = ax² + bx + c</span> пересекает ось X в точках, где уравнение равно нулю. Количество пересечений = количество корней.</div>
+    <svg></svg>
+    <label>a: <input type="range" data-slider="a" min="-3" max="3" value="1" step="0.5"></label>
+    <label>b: <input type="range" data-slider="b" min="-6" max="6" value="-1" step="0.5"></label>
+    <label>c: <input type="range" data-slider="c" min="-6" max="6" value="-2" step="0.5"></label>
+    <div class="widget-readout">
+      <span data-r="D"></span>
+      <span data-r="x"></span>
+      <span data-r="case"></span>
+    </div>
+  </div>
+
+  <h4>Алгоритм решения</h4>
+  <ol>
+    <li>Записать уравнение в виде <span data-tex="ax^2 + bx + c = 0">ax² + bx + c = 0</span>, найти a, b, c.</li>
+    <li>Посчитать D = b² − 4ac.</li>
+    <li>Если D &lt; 0 — «корней нет», конец.</li>
+    <li>Если D ≥ 0 — подставить в формулу корней.</li>
+    <li>Записать ответ.</li>
+  </ol>
+
+  <h4>Сравнение методов</h4>
+  <p><strong>Виета</strong> — быстрая в уме, когда коэффициенты целые и корни «красивые». <strong>Дискриминант</strong> — универсальный метод, всегда работает. На зачёте можно сначала попробовать подбор по Виета, если не выходит — считать дискриминант.</p>
+
+  <details class="boss">
+    <summary>Боссфайт</summary>
+    <p class="boss-task">Реши: <span data-tex="2x^2 - 5x + 2 = 0">2x² − 5x + 2 = 0</span>.</p>
+    <details class="boss-solution">
+      <summary><h5>Решение</h5></summary>
+      <p>a = 2, b = −5, c = 2. D = (−5)² − 4·2·2 = 25 − 16 = 9. √D = 3.</p>
+      <p><span data-tex="x_{1,2} = \frac{5 \pm 3}{4}">x = (5 ± 3) / 4</span>. Значит x₁ = 8/4 = <strong>2</strong>, x₂ = 2/4 = <strong>0.5</strong>. Ответ: <strong>x = 2 или x = 0.5</strong>.</p>
+    </details>
+  </details>
+</section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="assets/widgets.js"></script>
+</body>
+</html>
